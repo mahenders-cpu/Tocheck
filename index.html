@@ -1,0 +1,285 @@
+<!DOCTYPE html>   
+
+
+<!--   
+    we do our work between tags, it has opening <tag> and ending </tag> 
+    there are also single tag.. like <br> 
+   1. <html> </html> this is root tag . we do our work between this
+   2. lang='en' or lang="en" this is attribute which adds extra information to our tag
+   3. html is not case sensetive.. means HTML and html have same meaning unlike c++,java
+   4. <head>  </head> this is our head tags.. in this we write those informations which we don't want to show
+   5. <body>   </body> inside this we write those which we want to show
+     -->
+
+<html lang="en">   
+   
+ 
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+
+
+<body>
+    <!-- this is a comment -->
+    
+
+    <!-- HEADING TAG- headings are used for importance not only for size
+     so NEVER use heading tag for size (we change font size in css)
+     h1->largest size, h2->second largest, h3->....tille h6 -->
+     <h1> Heading 1 </h1>
+     <h2> Heading 2 </h2>
+     <h3> Heading 3 </h3>
+     <h4> Heading 4 </h4>
+     <h5> Heading 5 </h5>
+     <h6> Heading 6 </h6>
+
+
+
+     <!-- PARAGRAPH TAG- it is for writing a paragraph -->
+      <p> sample paragraph sample paragraph sample paragraph sample paragraph sample paragraph sample paragraph sample paragraph</p>
+
+
+
+    <!-- ANCHOR TAG- to link other page... it has two types- (1)absolute tag- to link other web
+                                                            (2)relative tag- to link own page
+        syntax:  <a href="https://google.com"> Word </a>
+           here a means anchor tag, href means link, "link" , Word -click word for link 
+           instead of that click word word we can put their click image(link will be opened by clicking on that image), just put image at the place of Word
+        syntax: <a href="https://google.com"> <img src="urlOfImage"> </a>
+           -->
+    <a href="https://google.com">Googlieee </a>      <!-- it is absoulute -->  
+    <br/>                                          <!--  <br> tag for new line -->
+    <a href="/hello.html">page  </a>                 <!-- it is relative (same website ka doosra page)--> <br/>
+    <a href="https://google.com"> <img src="https://www.instagram.com/google/" height="100"> </a>
+
+    <!-- in above case the link will open on same page.. to open link on different page we use an attribute targe="_main" -->
+     <a href="https://google.com" target="_main">Google</a>
+
+
+
+    <!-- IMAGE TAG- to add image in our website 
+     syntax:  <img src="urlOfImage" />
+     alt attribute-in any case like server issue if image in not shown then we add a Note for that image by using Alt attribute
+     syntax: <img src="urlOfImage" alt="Note" />
+     height attribute- we use height attribute to fix the size of image
+     syntax: <img src="url" height="100" />
+     same way we can use Width Attribute, (advise: use either height or width at a time so that image's structure do not affect)
+    -->
+
+     <img src="https://www.amazon.in/Aesthetic-Linen-Spiral-Notebook-Journal/dp/B0CLVBLNQC"/> 
+
+     <img 
+            src="https://www.amazon.in/Aesthetic-Linen-Spiral-Notebook-Journal/dp/B0CLVBLNQC"
+            alt="NoteBook"
+            width="50"
+     /> 
+    <br/>
+     <img src="/image.png"  alt ="NOTEbook"  height="100"/>    <!-- relative image from its own folder-->
+    
+
+<br/>
+     <!-- Bold,Italic,Underline tags -->
+      <b> To Bold </b>                      <br/>
+      <i> To Italic </i>                    <br/>
+      <u> to underline </u>                 <br/>
+
+      <!-- big,small tags for size of fonts -->
+       <big> For big font </big>            
+       <small> For small font </small>      <br/>
+    
+
+
+    <!-- HR tag- horizontal ruler,,,, gives a line between texts, put anywhere where u need a line -->
+     <p>Hello <hr> World </p>
+
+    <br/>
+     <!-- Subscript & Superscript Tag- for H20 (here for writing 2 , we use subscript)
+                                - for A^n + B (here for writing n in power of A , we use superscript) -->
+    <p>    H   <sub>2</sub>  O      </p>
+    <p>    A   <sup>n</sup>  +B     </p>                    <br>
+
+
+    <!-- PRE tag- used to display text as it is (without ignoring space and new line)
+    ex: if i write a paragraph: <p> hello       friends </p> here space between hello and friends will be ignored automatically . to print that... we use <pre> </pre> instead of <p> </p>    -->
+    <pre>
+        hello        friend this is my
+        html project 
+    </pre>
+    
+
+
+    <!-- PAGE LAYOUT
+    HEADER,MAIN(Section,Article,Aside),Footer
+    Main-introductory part of webpage (generally logo,name of website)
+    Footer-contain extra information of page at the end (like copyright info, contact details,privacy policy)
+    Section-used to divide a page into different parts or topics (main subheadings)
+    article-independent ,self contained content 
+    aside-which is not related to that page (like adds on page)    -->
+
+    <head>this is MS's page</head>
+    <main>
+        <section> 
+            Education 
+            <article>school education</article>
+            <article> college education</article>
+        </section>
+        <section> skills </section>
+        <section> Projects </section>
+
+        <aside> you can click on <a href="https://www.pw.live" target="_main">link</a> to buy pw batch </aside>
+    </main>
+    <footer> contact no. of ms-XXXX </footer>
+    
+
+
+<!-- DIV and SPAN tag:these are non-semantic (don't describe any meaning of content)
+    DIV-it is Block level container(it occupies the available width by default)
+    Span-it is inline conatiner (it takes only required space)
+    syntax: <div> </div>    <span>  </span>        -->
+
+
+
+
+
+<!-- LIST: it is used to represent real life list data
+unordered list-in bullet points
+oredered list- (1,2,3,4) or (a,b,c,d) or ...
+example: list of fruits
+ul=unordered list, li=list 
+ol=ordered list -->
+
+<ul>
+    <li>apple</li>
+    <li>mango</li>
+</ul>
+
+<!-- sublist inside list -->
+<ul>
+    <li>
+        apple
+        <ul>
+            <li>color: red</li>
+            <li>season: winters</li>
+        </ul>
+    </li>
+
+    <li>
+        mango
+        <ul>
+            <li>color: yellow</li>
+            <li>season: summer</li>
+        </ul>
+    </li>
+</ul>
+
+
+<ol>
+    <li>litchi</li>
+    <li>banana</li>
+</ol>
+
+
+
+
+
+<!-- TABLES: real life table data 
+tr=to make Table row, th=To define table header, td= to write table data   
+CAPTION- table is abtout? -->
+<table>
+        <caption>Student Information</caption>
+
+        <tr>
+            <th>name</th>
+            <th>roll NO.</th>
+            <th> marks</th>
+        </tr>
+
+        <tr>
+            <td>MS</td>
+            <td>25115088</td>
+            <td>80</td>
+
+        </tr>
+
+        <tr>
+            <td>Raj</td>
+            <td>25115112</td>
+            <td>82</td>
+        </tr>
+
+</table>
+
+<!--  how will programmer know which is heading, which is data? for this we have <thead> </thead> and <tbody> </tbody>   -->
+
+<table>
+        <caption>Student Information</caption>
+
+        <thead>
+        <tr>
+            <th>name</th>
+            <th>roll NO.</th>
+            <th> marks</th>
+        </tr>
+        </thead>
+
+        <tbody>
+        <tr>
+            <td>MS</td>
+            <td>25115088</td>
+            <td>80</td>
+        </tr>
+       
+        <tr>
+            <td>Raj</td>
+            <td>25115112</td>
+            <td>82</td>
+        </tr>
+        </tbody>
+
+</table>
+
+<!-- what if we don't want to write Name,roll No,marks... instead of that we want to write "Information" on all columns
+for this we have an attribute <th colspan="3"> </th>   here 3 is the no. of column on which we want a single word  -->
+
+<table>
+        
+
+        <thead>
+        <tr>
+            <th colspan="3">
+                Information
+            </th>
+        </tr>
+        </thead>
+
+        <tbody>
+        <tr>
+            <td>MS</td>
+            <td>25115088</td>
+            <td>80</td>
+        </tr>
+       
+        <tr>
+            <td>Raj</td>
+            <td>25115112</td>
+            <td>82</td>
+        </tr>
+        </tbody>
+
+</table>
+
+
+
+
+FORMS-these are used to collect data from the user
+
+
+</body>
+
+
+</html>
